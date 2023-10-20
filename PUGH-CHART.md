@@ -44,7 +44,7 @@ JUSTIFICATION FOR THE SCORES GIVEN
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
