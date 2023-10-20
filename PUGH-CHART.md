@@ -48,12 +48,13 @@ JUSTIFICATION FOR THE SCORES GIVEN
 
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
-1 | Resolution of the image | 0 |  
-Portability | 0 |  
-Easy of use | 0 |  
-Cost | 0 |  
-Use of standard parts | 0 |  
-  |   |   |  
+1
+  | Resolution of the image | 0 |  
+  |Portability | 0 |  
+  |Easy of use | 0 |  
+  |Cost | 0 |  
+  |Use of standard parts | 0 |  
+    
 2
   | Resolution of the image | + | Due to IRsensor it takes good image of the object.
   | Portability | - | As separate systems are used for different function portability is difficult.
