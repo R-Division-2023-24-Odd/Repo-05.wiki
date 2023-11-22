@@ -6,3 +6,6 @@
 
 # ALERTING UNIT
 <img width="620" alt="Screenshot 2023-11-03 161053" src="https://github.com/R-Division-2023-24-Odd/Repo-05/assets/146737971/d7bd2a6c-4bd0-451c-8347-8bb5f1b53de8">
+
+# FLOWCHART
+![FLOWCHART](https://github.com/R-Division-2023-24-Odd/Repo-05/assets/146737971/0050714a-473c-45f4-9e0b-8668b41643fb)
