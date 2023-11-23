@@ -40,7 +40,13 @@
 ## ROTATING TABLE
 <img width="537" alt="Screenshot 2023-11-23 074834" src="https://github.com/R-Division-2023-24-Odd/Repo-05/assets/146737971/293dc907-6cc0-4b0b-8c62-dc39e6e53cd3">
 
+## SUPPORT STAND
+<img width="754" alt="Screenshot 2023-11-23 080753" src="https://github.com/R-Division-2023-24-Odd/Repo-05/assets/146737971/455f584c-2a7c-4037-9da5-60f5e412d61f">
+
+
 ## ASSEMBLY
+![ASSEMBY2](https://github.com/R-Division-2023-24-Odd/Repo-05/assets/146737971/2c20f05b-e2b2-4feb-b264-692bea9eab23)
+
 <img width="379" alt="Screenshot 2023-11-20 222859" src="https://github.com/R-Division-2023-24-Odd/Repo-05/assets/146737971/85f62ef5-d9f6-42e2-80fc-148fd82002b5">
 
 
